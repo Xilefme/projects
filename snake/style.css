@@ -1,0 +1,28 @@
+body{
+    margin: 0;
+    min-height: 100vh;
+    background: #0b1a0f;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#gmae-container{
+    text-align: center;
+}
+
+#hud{
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 4px;
+    font-size: 18px;
+}
+
+canvas{
+    background: #12291a;
+    border: 2px solid#3c8a55;
+    width: min(400px, 90vw, calc(100vh - 100px));
+    height: auto;
+}
